@@ -11,6 +11,10 @@ SKILLS=(
   uspec-structure
   uspec-screen-reader
   uspec-motion
+  uspec-changelog-create
+  uspec-changelog-update
+  uspec-changelog-convert
+  uspec-property
 )
 
 for skill in "${SKILLS[@]}"; do
